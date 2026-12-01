@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "orm_patterns_datajoint"
 version = "0.0.4"
 authors = [
-    { name = "Lars B. Rollik", email = "L.B.Rollik@protonmail.com" }
+    { name = "Lars B. Rollik", email = "code@rollik.me" }
 ]
 license = { file = "LICENSE" }
 description = "orm-patterns-datajoint: Patterns for Object Relational Mapping (ORM) in Python (here via DataJoint)"
